@@ -14,7 +14,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+# lib/ is deliberately not ignored: it holds the website's shared source code
 lib64/
 parts/
 sdist/
@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Website (Next.js) ----
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Secrets: only the empty example file is committed
+.env.*
+!.env.example
+
+# Real participant data
+*.csv
+!teams.template.csv
+
+# Local editor and assistant settings
+.claude/
