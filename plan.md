@@ -1,6 +1,6 @@
 # ASTRA: Zero Hour, Round 1 Portal
 
-Status: **planned, not yet built** (1 December 2026). Event day: **3 December 2026**.
+Status: **frontend built and tried in demo mode, backend not yet connected** (1 December 2026). Event day: **3 December 2026**.
 
 ## 1. Goal
 
@@ -34,7 +34,7 @@ Shared files: `lib/types.ts`, `lib/supabase.ts`, `.env.example` and `package.jso
 
 ## 4. Shared contract (agree on this first)
 
-Both people build against these names. With them fixed, neither has to wait for the other.
+Both people build against these names. With them fixed, neither has to wait for the other. Exact column types, function rules and security rules are in [INTEGRATION.md](INTEGRATION.md).
 
 ### Tables
 
@@ -76,16 +76,16 @@ The service-role key stays in `.env.local`. Never commit it or use it in website
 
 ### Tasks
 
-- [ ] **A1.** Create the Next.js and Tailwind project, push it to a shared Git repository
-- [ ] **A2.** Theme: colours, fonts, clipped-corner buttons, grid overlay, header and footer
-- [ ] **A3.** Mock data in `lib/mock/` matching the contract
-- [ ] **A4.** `/` : hero, countdown, Round 1 summary, links to sign-in and leaderboard
-- [ ] **A5.** `/login` : email and password, USN clean-up, clear error messages, redirect by role
-- [ ] **A6.** `/mission` : brief, evidence downloads, timer, upload with file checks, submission status
-- [ ] **A7.** `/leaderboard` : ranked table, auto-refresh, empty state
-- [ ] **A8.** `/admin` : round times, brief, evidence, rubric, submissions, AI score and feedback, flags, override, regrade, publish one or all
-- [ ] **A9.** Replace mock data with Supabase calls
-- [ ] **A10.** Mobile layout, loading and error states
+- [ ] **A1.** Create the Next.js and Tailwind project, push it to a shared Git repository (created, not yet pushed)
+- [x] **A2.** Theme: colours, fonts, clipped-corner buttons, grid overlay, header and footer
+- [x] **A3.** Mock data in `lib/mock/` matching the contract
+- [x] **A4.** `/` : hero, countdown, Round 1 summary, links to sign-in and leaderboard
+- [x] **A5.** `/login` : email and password, USN clean-up, clear error messages, redirect by role
+- [x] **A6.** `/mission` : brief, evidence downloads, timer, upload with file checks, submission status
+- [x] **A7.** `/leaderboard` : ranked table, auto-refresh, empty state
+- [x] **A8.** `/admin` : round times, brief, evidence, rubric, submissions, AI score and feedback, flags, override, regrade, publish one or all
+- [ ] **A9.** Replace mock data with Supabase calls (calls written, not yet tested against a real project)
+- [x] **A10.** Mobile layout, loading and error states
 - [ ] **A11.** Deploy to Vercel (after organiser go-ahead)
 
 ### Theme reference
